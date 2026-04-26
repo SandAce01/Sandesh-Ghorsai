@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sandesh Ghorsai — Mechanical Engineering Portfolio</title>
+  <meta name="description" content="Mechanical Engineering portfolio of Sandesh Ghorsai — CAD/CAE, Robotics, Drone Design, Simulation, and Research." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ─── CURSOR ─── -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ─── NAV ─── -->
+  <nav class="nav" id="nav">
+    <a href="#hero" class="nav-logo">SG<span class="dot">.</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about"      class="nav-link">About</a></li>
+      <li><a href="#skills"     class="nav-link">Skills</a></li>
+      <li><a href="#projects"   class="nav-link">Projects</a></li>
+      <li><a href="#design"     class="nav-link">Design</a></li>
+      <li><a href="#simulation" class="nav-link">Simulation</a></li>
+      <li><a href="#blog"       class="nav-link">Blog</a></li>
+      <li><a href="#contact"    class="nav-link cta">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ─── HERO ─── -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <canvas id="heroCanvas"></canvas>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Mechanical Engineer · Designer · Innovator</p>
+      <h1 class="hero-title">
+        <span class="line">Sandesh</span>
+        <span class="line accent-text">Ghorsai</span>
+      </h1>
+      <p class="hero-subtitle">
+        CAD/CAE specialist and competitive robotics enthusiast from Pokhara, Nepal.
+        I design systems — from pesticide-spraying drones and go-karts to EV battery labs and hydropower P&amp;IDs.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="assets/CV_Sandesh_Ghorsai.pdf" class="btn btn-ghost" download>
+          <i class="fas fa-download"></i> Download CV
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" data-target="8">0</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-target="3">0</span>
+          <span class="stat-label">Internships</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-target="6">0</span>
+          <span class="stat-label">Awards</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─── -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrap">
+          <div class="about-img-placeholder">
+            <!-- Replace the line below with: <img src="assets/your-photo.jpg" alt="Sandesh Ghorsai" style="width:100%;height:100%;object-fit:cover;border-radius:12px;"> -->
+            <i class="fas fa-user-astronaut"></i>
+            <p class="img-hint">Add your photo here</p>
+          </div>
+          <div class="about-tag tag-1"><i class="fas fa-drafting-compass"></i> SolidWorks · AutoCAD</div>
+          <div class="about-tag tag-2"><i class="fas fa-calculator"></i> ANSYS FEA/CFD</div>
+          <div class="about-tag tag-3"><i class="fas fa-robot"></i> Robotics Club Head</div>
+        </div>
+        <div class="about-text">
+          <p class="section-label">/ About Me</p>
+          <h2 class="section-title">Building machines that solve real problems.</h2>
+          <p>
+            I'm a Mechanical Engineering undergraduate at IOE Pashchimanchal Campus, Pokhara, graduating April 2026.
+            My work sits at the intersection of mechanical design, simulation, and intelligent systems — from
+            fabricating competitive robots to coordinating a UNDP-funded EV battery research lab.
+          </p>
+          <p>
+            I've interned at a dairy manufacturing plant, a hydropower station, and an EV enterprise —
+            each sharpening my practical instinct for how things actually work in the field.
+            Outside coursework, I lead the Robotics Club and have competed at TechFest IIT Bombay.
+          </p>
+          <div class="about-meta">
+            <div class="meta-item"><i class="fas fa-map-marker-alt"></i> Lamachour-16, Pokhara, Nepal</div>
+            <div class="meta-item"><i class="fas fa-envelope"></i> sandeshghorsai@gmail.com</div>
+            <div class="meta-item"><i class="fas fa-phone"></i> +977 9842904451</div>
+          </div>
+          <div class="about-links">
+            <a href="assets/CV_Sandesh_Ghorsai.pdf" class="btn btn-outline" download>
+              <i class="fas fa-download"></i> CV
+            </a>
+            <a href="https://www.linkedin.com/in/sandesh-ghorsai" target="_blank" class="btn btn-outline">
+              <i class="fab fa-linkedin"></i> LinkedIn
+            </a>
+            <a href="https://grabcad.com/sandesh.ghorsai-1" target="_blank" class="btn btn-outline">
+              <i class="fas fa-cube"></i> GrabCAD
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Education -->
+      <div class="edu-block">
+        <p class="section-label" style="margin-top:64px;">/ Education</p>
+        <div class="edu-card">
+          <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="edu-info">
+            <h3>Bachelor in Mechanical Engineering</h3>
+            <p class="edu-school">Institute of Engineering, Pashchimanchal Campus — Pokhara, Nepal</p>
+            <p class="edu-date"><i class="fas fa-calendar"></i> Apr 2022 – Apr 2026</p>
+            <p class="edu-courses">
+              <strong>Coursework:</strong> Thermodynamics · Heat Transfer · Fluid Mechanics · Control Systems · Mechanical Design & Simulation
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SKILLS ─── -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <p class="section-label center">/ Skills</p>
+      <h2 class="section-title center">Tools &amp; Technologies</h2>
+      <div class="skills-grid">
+
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-drafting-compass"></i></div>
+          <h3>CAD &amp; Design</h3>
+          <ul class="skill-list">
+            <li><span>SolidWorks</span><div class="bar"><div class="bar-fill" data-w="90"></div></div></li>
+            <li><span>AutoCAD</span><div class="bar"><div class="bar-fill" data-w="85"></div></div></li>
+            <li><span>3D Modeling / Sheet Metal</span><div class="bar"><div class="bar-fill" data-w="88"></div></div></li>
+            <li><span>GD&amp;T Basics</span><div class="bar"><div class="bar-fill" data-w="72"></div></div></li>
+          </ul>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-calculator"></i></div>
+          <h3>Simulation &amp; FEA/CFD</h3>
+          <ul class="skill-list">
+            <li><span>ANSYS Structural (FEA)</span><div class="bar"><div class="bar-fill" data-w="85"></div></div></li>
+            <li><span>ANSYS Fluent (CFD)</span><div class="bar"><div class="bar-fill" data-w="80"></div></div></li>
+            <li><span>MATLAB</span><div class="bar"><div class="bar-fill" data-w="78"></div></div></li>
+            <li><span>P&amp;ID Design</span><div class="bar"><div class="bar-fill" data-w="82"></div></div></li>
+          </ul>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-print"></i></div>
+          <h3>Manufacturing</h3>
+          <ul class="skill-list">
+            <li><span>Additive Manufacturing (3D Print)</span><div class="bar"><div class="bar-fill" data-w="88"></div></div></li>
+            <li><span>Subtractive Manufacturing</span><div class="bar"><div class="bar-fill" data-w="75"></div></div></li>
+            <li><span>Weldments &amp; Fabrication</span><div class="bar"><div class="bar-fill" data-w="80"></div></div></li>
+            <li><span>Reverse Engineering</span><div class="bar"><div class="bar-fill" data-w="85"></div></div></li>
+          </ul>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-icon"><i class="fas fa-robot"></i></div>
+          <h3>Robotics &amp; Systems</h3>
+          <ul class="skill-list">
+            <li><span>Embedded Systems Integration</span><div class="bar"><div class="bar-fill" data-w="78"></div></div></li>
+            <li><span>Drone Design (UAV)</span><div class="bar"><div class="bar-fill" data-w="82"></div></div></li>
+            <li><span>Control Systems</span><div class="bar"><div class="bar-fill" data-w="74"></div></div></li>
+            <li><span>EV &amp; Battery Technology</span><div class="bar"><div class="bar-fill" data-w="70"></div></div></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PROJECTS ─── -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <p class="section-label">/ Projects</p>
+      <h2 class="section-title">Engineering Projects &amp; Achievements</h2>
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="drone">Drone / UAV</button>
+        <button class="filter-btn" data-filter="robotics">Robotics</button>
+        <button class="filter-btn" data-filter="research">Research</button>
+        <button class="filter-btn" data-filter="internship">Internship</button>
+      </div>
+      <div class="projects-grid" id="projectsGrid">
+
+        <!-- Drone -->
+        <article class="project-card reveal" data-category="drone">
+          <div class="project-img" style="background: linear-gradient(135deg,#0a0f1e,#0d1f35);">
+            <i class="fas fa-helicopter project-icon"></i>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Major Project · Drone</span>
+            <h3>Pesticide Spraying Hexacopter</h3>
+            <p>
+              Designed and developed a 0.5L pesticide-spraying hexacopter for smallholder farmers in Nepal.
+              Performed FEA of the drone frame and CFD analysis of propellers using ANSYS.
+            </p>
+            <div class="project-tech">
+              <span>ANSYS FEA</span><span>ANSYS CFD</span><span>SolidWorks</span><span>UAV Design</span>
+            </div>
+            <div class="project-meta-row">
+              <span><i class="fas fa-calendar"></i> May 2025 – Mar 2026</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link primary"><i class="fas fa-arrow-right"></i> Details</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Go-Kart -->
+        <article class="project-card reveal" data-category="robotics">
+          <div class="project-img" style="background: linear-gradient(135deg,#1a0a00,#2d1200);">
+            <i class="fas fa-car project-icon"></i>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Robotics · 🏆 Best Engineering Award</span>
+            <h3>Go-Kart Design &amp; Fabrication</h3>
+            <p>
+              Designed and fabricated a functional cross-kart for a national-level karting competition.
+              Awarded the <strong>Best Engineering Award</strong> at MechTRIX 2025.
+            </p>
+            <div class="project-tech">
+              <span>SolidWorks</span><span>Fabrication</span><span>Structural Design</span>
+            </div>
+            <div class="project-meta-row">
+              <span><i class="fas fa-calendar"></i> Nov 2024 – Feb 2025</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link primary"><i class="fas fa-arrow-right"></i> Details</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- RC Aircraft -->
+        <article class="project-card reveal" data-category="robotics">
+          <div class="project-img" style="background: linear-gradient(135deg,#00100a,#001a14);">
+            <i class="fas fa-plane project-icon"></i>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Robotics · 🏆 Endurance Category Winner</span>
+            <h3>RC Aircraft — IIT Bombay Aeromodelling</h3>
+            <p>
+              Led a 4-member team to design and build a payload-lifting aircraft under 1 kg weight
+              and 1 m wingspan. Won the Endurance Category at MechTRIX 2025.
+            </p>
+            <div class="project-tech">
+              <span>Aeromodelling</span><span>Team Lead</span><span>Payload Design</span>
+            </div>
+            <div class="project-meta-row">
+              <span><i class="fas fa-calendar"></i> Jun – Oct 2024</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link primary"><i class="fas fa-arrow-right"></i> Details</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- RC Boat -->
+        <article class="project-card reveal" data-category="robotics">
+          <div class="project-img" style="background: linear-gradient(135deg,#001020,#001e35);">
+            <i class="fas fa-ship project-icon"></i>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Robotics · 🏆 1st Place DELTA 4.0</span>
+            <h3>RC Boat — ROWBOATICS IIT Bombay</h3>
+            <p>
+              Built a propeller-rudder boat, securing 9th at TechFest IIT Bombay.
+              Redesigned with a pond-cleaning mechanism and won <strong>1st place at DELTA 4.0</strong>.
+            </p>
+            <div class="project-tech">
+              <span>Marine Design</span><span>Propulsion</span><span>Mechanism Design</span>
+            </div>
+            <div class="project-meta-row">
+              <span><i class="fas fa-calendar"></i> Oct – Dec 2023</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link primary"><i class="fas fa-arrow-right"></i> Details</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Quadruped Bot -->
+        <article class="project-card reveal" data-category="robotics">
+          <div class="project-img" style="background: linear-gradient(135deg,#0f0a1a,#1a1028);">
+            <i class="fas fa-robot project-icon"></i>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Robotics · Rescue Systems</span>
+            <h3>Quadruped Bot — Terrain Navigation</h3>
+            <p>
+              Designed and 3D-printed a quadruped robot and studied its maneuverability on uneven terrain
+              for search-and-rescue operation applications.
+            </p>
+            <div class="project-tech">
+              <span>3D Printing</span><span>SolidWorks</span><span>Locomotion Study</span>
+            </div>
+            <div class="project-meta-row">
+              <span><i class="fas fa-calendar"></i> Jun – Oct 2023</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link primary"><i class="fas fa-arrow-right"></i> Details</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Rice Husk Research -->
+        <article class="project-card reveal" data-category="research">
+          <div class="project-img" style="background: linear-gradient(135deg,#101008,#1e1c00);">
+            <i class="fas fa-flask project-icon"></i>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Research Article · Sustainable Materials</span>
+            <h3>Sustainable Brick Manufacturing with Rice Husk Ash</h3>
+            <p>
+              Investigated rice husk ash as a partial clay substitute in brick production.
+              Tested 7 compositions; concluded 5% RHA meets NBC 109-1994 structural standards.
+            </p>
+            <div class="project-tech">
+              <span>Materials Testing</span><span>Structural Analysis</span><span>NBC Standards</span>
+            </div>
+            <div class="project-meta-row">
+              <span><i class="fas fa-calendar"></i> Feb – Dec 2024</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link"><i class="fas fa-file-pdf"></i> Paper</a>
+              <a href="#" class="project-link primary"><i class="fas fa-arrow-right"></i> Details</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Sujal Dairy Internship -->
+        <article class="project-card reveal" data-category="internship">
+          <div class="project-img" style="background: linear-gradient(135deg,#0a1010,#081818);">
+            <i class="fas fa-industry project-icon"></i>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Internship · Engineering &amp; Maintenance</span>
+            <h3>Sujal Dairy Pvt. Ltd. — CAD &amp; P&amp;ID Work</h3>
+            <p>
+              Reverse-engineered Milk Agitation Tank and Husk Screw Feeder into CAD models.
+              Analyzed boiler and ammonia plant. Designed P&amp;ID for the water treatment plant.
+            </p>
+            <div class="project-tech">
+              <span>SolidWorks</span><span>AutoCAD</span><span>P&amp;ID</span><span>Reverse Engineering</span>
+            </div>
+            <div class="project-meta-row">
+              <span><i class="fas fa-calendar"></i> Sept – Nov 2024</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link primary"><i class="fas fa-arrow-right"></i> Details</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Hydropower Internship -->
+        <article class="project-card reveal" data-category="internship">
+          <div class="project-img" style="background: linear-gradient(135deg,#001518,#002428);">
+            <i class="fas fa-water project-icon"></i>
+          </div>
+          <div class="project-body">
+            <span class="project-tag">Internship · Hydropower</span>
+            <h3>PuwaKhola Hydropower Station — Mechanical Intern</h3>
+            <p>
+              Gained hands-on experience with hydropower components and maintenance procedures.
+              Developed P&amp;ID of the water supply and cooling system and monitored power generation.
+            </p>
+            <div class="project-tech">
+              <span>P&amp;ID</span><span>Hydraulic Systems</span><span>Maintenance</span>
+            </div>
+            <div class="project-meta-row">
+              <span><i class="fas fa-calendar"></i> Oct 2025</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link primary"><i class="fas fa-arrow-right"></i> Details</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── DESIGN ─── -->
+  <section class="section design" id="design">
+    <div class="container">
+      <p class="section-label center">/ Design</p>
+      <h2 class="section-title center">CAD &amp; Design Gallery</h2>
+      <p class="section-sub center">
+        From reverse-engineered industrial components to competition vehicle frames —
+        all modeled in SolidWorks and AutoCAD. View full models on
+        <a href="https://grabcad.com/sandesh.ghorsai-1" target="_blank" style="color:var(--accent);">GrabCAD</a>.
+      </p>
+      <div class="design-gallery">
+        <div class="design-item large">
+          <div class="design-placeholder">
+            <i class="fas fa-helicopter"></i>
+            <span>Upload: Hexacopter CAD render</span>
+          </div>
+          <div class="design-overlay"><p>Pesticide Spraying Hexacopter — SolidWorks</p></div>
+        </div>
+        <div class="design-item">
+          <div class="design-placeholder"><i class="fas fa-car"></i><span>Upload: Go-Kart frame CAD</span></div>
+          <div class="design-overlay"><p>Go-Kart Frame Design</p></div>
+        </div>
+        <div class="design-item">
+          <div class="design-placeholder"><i class="fas fa-ship"></i><span>Upload: RC Boat model</span></div>
+          <div class="design-overlay"><p>RC Boat — Propeller/Rudder</p></div>
+        </div>
+        <div class="design-item">
+          <div class="design-placeholder"><i class="fas fa-robot"></i><span>Upload: Quadruped STL</span></div>
+          <div class="design-overlay"><p>Quadruped Bot — 3D Print</p></div>
+        </div>
+        <div class="design-item">
+          <div class="design-placeholder"><i class="fas fa-network-wired"></i><span>Upload: P&ID diagram</span></div>
+          <div class="design-overlay"><p>Water Treatment P&amp;ID — Sujal Dairy</p></div>
+        </div>
+      </div>
+      <p class="gallery-hint">
+        <i class="fas fa-info-circle"></i>
+        To add your real renders: replace the placeholder divs above with
+        <code>&lt;img src="assets/images/your-render.jpg" alt="..." /&gt;</code>
+      </p>
+    </div>
+  </section>
+
+  <!-- ─── SIMULATION ─── -->
+  <section class="section simulation" id="simulation">
+    <div class="container">
+      <p class="section-label">/ Simulation</p>
+      <h2 class="section-title">Simulation &amp; Analysis</h2>
+      <p style="color:var(--text-dim);margin-bottom:48px;max-width:560px;">
+        ANSYS-powered structural and fluid analysis — applied to real projects like drone frame FEA
+        and propeller CFD, plus prosthetic limb structural optimization.
+      </p>
+      <div class="sim-grid">
+
+        <div class="sim-card reveal">
+          <div class="sim-visual fea-visual">
+            <div class="sim-canvas"></div>
+            <div class="sim-badge">FEA — ANSYS</div>
+          </div>
+          <div class="sim-info">
+            <h3>Finite Element Analysis</h3>
+            <p>
+              Structural simulation of the hexacopter drone frame to validate strength under load.
+              Also used for prosthetic limb optimization (Technical Excellence Award, CAD Wars VECTOR 2026).
+            </p>
+            <ul>
+              <li><i class="fas fa-check"></i> Drone frame static stress analysis</li>
+              <li><i class="fas fa-check"></i> Prosthetic limb structural optimization</li>
+              <li><i class="fas fa-check"></i> Material selection for weight vs. strength</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="sim-card reveal">
+          <div class="sim-visual cfd-visual">
+            <div class="sim-canvas"></div>
+            <div class="sim-badge">CFD — ANSYS Fluent</div>
+          </div>
+          <div class="sim-info">
+            <h3>Computational Fluid Dynamics</h3>
+            <p>
+              CFD analysis of hexacopter propellers to study thrust, pressure distribution,
+              and airflow for optimal spraying pattern and hover efficiency.
+            </p>
+            <ul>
+              <li><i class="fas fa-check"></i> Propeller thrust &amp; pressure mapping</li>
+              <li><i class="fas fa-check"></i> Spray distribution analysis</li>
+              <li><i class="fas fa-check"></i> ANSYS Fluent — turbulence modeling</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="sim-card reveal">
+          <div class="sim-visual ctrl-visual">
+            <canvas id="controlCanvas" width="400" height="240"></canvas>
+            <div class="sim-badge">MATLAB / Control</div>
+          </div>
+          <div class="sim-info">
+            <h3>MATLAB &amp; Control Systems</h3>
+            <p>
+              Applied control systems coursework alongside hydropower monitoring and boiler analysis.
+              MATLAB used for data processing and system modeling throughout academic projects.
+            </p>
+            <ul>
+              <li><i class="fas fa-check"></i> Step response &amp; system modeling</li>
+              <li><i class="fas fa-check"></i> Boiler &amp; ammonia plant analysis</li>
+              <li><i class="fas fa-check"></i> Electricity generation monitoring</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── ACHIEVEMENTS TIMELINE ─── -->
+  <section class="section achievements" id="achievements">
+    <div class="container">
+      <p class="section-label center">/ Achievements</p>
+      <h2 class="section-title center">Awards &amp; Recognitions</h2>
+      <div class="timeline">
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-date">2026</div>
+          <div class="tl-card">
+            <span class="tl-award">🏆 Technical Excellence Award</span>
+            <h4>CAD Wars — VECTOR 2026</h4>
+            <p>Optimized a mechanical prosthetic limb using structural FEA analysis.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-date">2025</div>
+          <div class="tl-card">
+            <span class="tl-award">🏆 Best Engineering Award</span>
+            <h4>MechTRIX 2025 — Go-Kart Competition</h4>
+            <p>Awarded for design and fabrication of the cross-kart at a national-level competition.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-date">2025</div>
+          <div class="tl-card">
+            <span class="tl-award">🥇 Winner — Endurance Category</span>
+            <h4>MechTRIX 2025 — RC Aircraft</h4>
+            <p>Led 4-member team to build payload-lifting aircraft for IIT Bombay aeromodelling competition.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-date">2025</div>
+          <div class="tl-card">
+            <span class="tl-award">🏆 Design Accuracy Excellence Award</span>
+            <h4>Reverse Engineering — OCTATE 2025</h4>
+            <p>Developed a CAD model of the anti-ackerman steering system of a pre-built Go-Kart.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-date">2025</div>
+          <div class="tl-card">
+            <span class="tl-award">🥇 Winner</span>
+            <h4>Online BE Design Competition — MechTRIX 2025</h4>
+            <p>Conceptualized and designed an all-terrain navigation device for rescue operations.</p>
+          </div>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-date">2024</div>
+          <div class="tl-card">
+            <span class="tl-award">🥇 1st Place — DELTA 4.0</span>
+            <h4>RC Boat — Pond Cleaning Mechanism</h4>
+            <p>Redesigned competition boat with a pond-cleaning mechanism. Also placed 9th at TechFest IIT Bombay.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── BLOG ─── -->
+  <section class="section blog" id="blog">
+    <div class="container">
+      <p class="section-label">/ Blog</p>
+      <h2 class="section-title">Engineering Thoughts</h2>
+      <p style="color:var(--text-dim);margin-bottom:40px;max-width:500px;">
+        Articles on simulation, design, robotics, and engineering lessons learned in the field and in competition.
+        Replace these placeholders with your real articles once published.
+      </p>
+      <div class="blog-grid">
+
+        <article class="blog-card featured reveal">
+          <div class="blog-meta">
+            <span class="blog-cat">Drone Design</span>
+            <span class="blog-date">Mar 2026</span>
+          </div>
+          <h3>Building Nepal's First Agricultural Hexacopter: Lessons from Design to Field Test</h3>
+          <p>
+            What we learned designing a pesticide-spraying drone from scratch — from propeller CFD
+            to frame FEA, spray nozzle placement, and the realities of farming in hilly terrain.
+          </p>
+          <a href="#" class="blog-readmore">Read Article <i class="fas fa-arrow-right"></i></a>
+        </article>
+
+        <article class="blog-card reveal">
+          <div class="blog-meta">
+            <span class="blog-cat">Simulation</span>
+            <span class="blog-date">Dec 2024</span>
+          </div>
+          <h3>Why FEA Before Fabrication Saved Our Go-Kart</h3>
+          <p>Running structural simulation before cutting metal caught a critical stress concentration that would have failed the chassis mid-race.</p>
+          <a href="#" class="blog-readmore">Read <i class="fas fa-arrow-right"></i></a>
+        </article>
+
+        <article class="blog-card reveal">
+          <div class="blog-meta">
+            <span class="blog-cat">Research</span>
+            <span class="blog-date">Dec 2024</span>
+          </div>
+          <h3>Rice Husk Ash in Bricks: What the Numbers Actually Say</h3>
+          <p>A plain-language breakdown of our research findings on using agricultural waste as a sustainable construction material.</p>
+          <a href="#" class="blog-readmore">Read <i class="fas fa-arrow-right"></i></a>
+        </article>
+
+        <article class="blog-card reveal">
+          <div class="blog-meta">
+            <span class="blog-cat">EV &amp; Energy</span>
+            <span class="blog-date">Apr 2026</span>
+          </div>
+          <h3>Second Life for EV Batteries: What We Found at the Battery Innovation Lab</h3>
+          <p>Running a UNDP-funded lab studying battery repurposing gave us a practical view of Nepal's e-waste challenge and what comes next.</p>
+          <a href="#" class="blog-readmore">Read <i class="fas fa-arrow-right"></i></a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ─── -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <p class="section-label center">/ Contact</p>
+      <h2 class="section-title center">Let's Connect</h2>
+      <p class="section-sub center">
+        Open to research collaborations, engineering projects, and opportunities in mechanical design and simulation.
+      </p>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:sandeshghorsai@gmail.com">sandeshghorsai@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <div>
+              <strong>Phone</strong>
+              <a href="tel:+9779842904451">+977 9842904451</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fab fa-linkedin"></i>
+            <div>
+              <strong>LinkedIn</strong>
+              <a href="https://www.linkedin.com/in/sandesh-ghorsai" target="_blank">linkedin.com/in/sandesh-ghorsai</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-cube"></i>
+            <div>
+              <strong>GrabCAD</strong>
+              <a href="https://grabcad.com/sandesh.ghorsai-1" target="_blank">grabcad.com/sandesh.ghorsai-1</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <strong>Location</strong>
+              <span>Lamachour-16, Pokhara, Nepal</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Full Name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Research Collaboration, Project, Opportunity..." />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or idea..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <p class="form-note">
+            Or reach me directly at
+            <a href="mailto:sandeshghorsai@gmail.com" style="color:var(--accent);">sandeshghorsai@gmail.com</a>
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="nav-logo">SG<span class="dot">.</span></span>
+        <p>Mechanical Engineering Portfolio<br>Hosted on GitHub Pages · Built with HTML, CSS &amp; JS</p>
+      </div>
+      <div class="footer-links">
+        <a href="#hero">Top</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Awards</a>
+        <a href="#blog">Blog</a>
+        <a href="assets/CV_Sandesh_Ghorsai.pdf" download>CV</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Sandesh Ghorsai · Pokhara, Nepal</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+  <!-- ─── EXTRA STYLES for new sections ─── -->
+  <style>
+    /* About meta row */
+    .about-meta {
+      display: flex; flex-direction: column; gap: 8px;
+      margin: 20px 0;
+    }
+    .meta-item {
+      display: flex; align-items: center; gap: 10px;
+      font-family: var(--font-mono); font-size: 0.8rem;
+      color: var(--text-dim);
+    }
+    .meta-item i { color: var(--accent); width: 14px; }
+
+    /* Education block */
+    .edu-block { margin-top: 24px; }
+    .edu-card {
+      display: flex; gap: 20px; align-items: flex-start;
+      background: var(--bg3); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 28px;
+      margin-top: 16px;
+    }
+    .edu-icon {
+      width: 48px; height: 48px; flex-shrink: 0;
+      background: rgba(232,197,71,0.1); border-radius: var(--radius);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--accent); font-size: 1.2rem;
+    }
+    .edu-info h3 {
+      font-family: var(--font-head); font-weight: 700;
+      font-size: 1.05rem; margin-bottom: 4px;
+    }
+    .edu-school { color: var(--text-dim); font-size: 0.9rem; margin-bottom: 4px; }
+    .edu-date {
+      font-family: var(--font-mono); font-size: 0.72rem;
+      color: var(--text-muted); margin-bottom: 8px;
+      display: flex; align-items: center; gap: 6px;
+    }
+    .edu-courses { font-size: 0.88rem; color: var(--text-dim); }
+
+    /* Project meta row */
+    .project-meta-row {
+      font-family: var(--font-mono); font-size: 0.7rem;
+      color: var(--text-muted); margin-bottom: 12px;
+      display: flex; align-items: center; gap: 6px;
+    }
+    .project-meta-row i { color: var(--accent); }
+
+    /* Gallery hint */
+    .gallery-hint {
+      font-family: var(--font-mono); font-size: 0.72rem;
+      color: var(--text-muted); text-align: center;
+      margin-top: 20px;
+    }
+    .gallery-hint code {
+      background: var(--bg3); padding: 2px 6px;
+      border-radius: 3px; color: var(--accent2);
+    }
+
+    /* Timeline */
+    .achievements { background: var(--bg); }
+    .timeline {
+      position: relative;
+      margin-top: 48px;
+      padding-left: 40px;
+    }
+    .timeline::before {
+      content: '';
+      position: absolute; left: 8px; top: 0; bottom: 0;
+      width: 1px; background: var(--border);
+    }
+    .tl-item {
+      position: relative;
+      margin-bottom: 32px;
+      display: grid;
+      grid-template-columns: 64px 1fr;
+      gap: 16px;
+      align-items: start;
+    }
+    .tl-dot {
+      position: absolute;
+      left: -35px; top: 6px;
+      width: 10px; height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 2px solid var(--bg);
+      box-shadow: 0 0 8px rgba(232,197,71,0.4);
+    }
+    .tl-date {
+      font-family: var(--font-mono);
+      font-size: 0.72rem; color: var(--text-muted);
+      padding-top: 4px;
+    }
+    .tl-card {
+      background: var(--bg2); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 20px 24px;
+      transition: var(--transition);
+    }
+    .tl-card:hover { border-color: rgba(232,197,71,0.3); }
+    .tl-award {
+      font-family: var(--font-mono); font-size: 0.7rem;
+      color: var(--accent); letter-spacing: 0.06em;
+      display: block; margin-bottom: 4px;
+    }
+    .tl-card h4 {
+      font-family: var(--font-head); font-weight: 700;
+      font-size: 0.95rem; margin-bottom: 6px;
+    }
+    .tl-card p { font-size: 0.88rem; color: var(--text-dim); }
+
+    @media (max-width: 640px) {
+      .timeline { padding-left: 24px; }
+      .tl-item { grid-template-columns: 48px 1fr; }
+      .tl-dot { left: -19px; }
+      .edu-card { flex-direction: column; }
+    }
+  </style>
+</body>
+</html>
